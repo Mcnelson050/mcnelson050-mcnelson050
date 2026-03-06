@@ -19,7 +19,7 @@ Currently learning and building hands-on skills in:
 
 
 ### 📫 Connect with Me  
-- 💼 https://www.linkedin.com/public-profile/settings?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact-info%3BOMqRkO9yT2OLPMNN3301Fw%3D%3D 
+- 💼 www.linkedin.com/in/izunnamadu-cybersecurity3D 
 - 🐦 https://x.com/Nelsonclever  
 - 📧 Email: mcnelson050@gmail.com 
 
